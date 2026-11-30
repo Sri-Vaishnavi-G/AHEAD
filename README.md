@@ -92,4 +92,4 @@ Incoming JSON payloads trigger audit logging, MQTT publishing, dark-mode tactica
 
 ## Contributors
 - **Gottumukkala Sri Vaishnavi** ([@Sri-Vaishnavi-G](https://github.com/Sri-Vaishnavi-G)) — DSP modeling, TDOA/telemetry pipeline & documentation[cite: 52]
-- **Varikuppala Sri vidya** ([@Srividya1089](https://github.com/Srividya1089)) — DSP modeling, Node-RED/alert integration & documentation[cite: 52]
+- **Varikuppala Srividya** ([@Srividya1089](https://github.com/Srividya1089)) — DSP modeling, Node-RED/alert integration & documentation[cite: 52]
